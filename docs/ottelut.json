@@ -1,5 +1,5 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 10.40",
+  "paivitetty": "29. marraskuuta 2026 klo 10.41",
   "tulevat": [
     {
       "match_id": "1012848",
@@ -703,6 +703,7 @@
       "lapsi": "Moritz",
       "joukkue": "U15 1D",
       "omaKotona": true,
+      "poissa": true,
       "mennyt": true
     },
     {
@@ -734,6 +735,7 @@
       "lapsi": "Bruno",
       "joukkue": "ToPo M1A",
       "omaKotona": false,
+      "poissa": true,
       "striimi": "https://koristv.fi/lrnmky-m1/games/g/cvqhynqd",
       "mennyt": true
     },
