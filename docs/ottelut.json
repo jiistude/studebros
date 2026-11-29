@@ -1,5 +1,5 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 10.47",
+  "paivitetty": "29. marraskuuta 2026 klo 11.37",
   "tulevat": [
     {
       "match_id": "1012848",
@@ -715,10 +715,14 @@
       "vieras": "HBA-Märsky",
       "sarja": "Miesten I divisioona A",
       "halli": "Jyväskylän Monitoimitalo, Kuntoportti 3, Jyväskylä",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006662/statistics",
+      "linkki": "https://basket.fi/live/?%7Ew=f%7EeJxNjDEKwzAMAL8SNFcQVVEid-_aP0iOBIHQxZ5a-vfiTh3vOO4NDW4TqHgRW69oFIlESVhYFT2XOStrXcLgMsE54nji_THoNah160frR21D5S-QWJ11_7sZU6KwmG-x-V4qfL6_SCDb",
       "lapsi": "Werner",
       "joukkue": "HBA M1A",
       "omaKotona": false,
+      "pisteetKoti": 93,
+      "pisteetVieras": 84,
+      "muistiinpano": "",
+      "linkkiKasin": true,
       "striimi": "https://koristv.fi/jba-m1/games/g/du4pg1kq",
       "mennyt": true
     },
