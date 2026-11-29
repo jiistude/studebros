@@ -53,8 +53,8 @@
 2026-09-19 102-56 https://tulospalvelu.basket.fi/match/1005600/lineups | MU19 SM-karsintaa.
 2026-09-20 10:00 82-65 https://tulospalvelu.basket.fi/match/1005602/lineups | MU19 SM-karsintaa.
 2026-09-20 16:30 94-79 https://tulospalvelu.basket.fi/match/1005620/lineups | MU19 SM-karsintaa. Voitolla sarjapaikka MU19 SM-sarjaan kaudelle 2026-2027.
-2026-10-17 14:30 86-66 Bruno https://tulospalvelu.basket.fi/match/1006905/statistics
-2026-10-24 15:30 71-54
+2026-10-17 14:30 86-66 Bruno https://basket.fi/live/?%7Ew=f%7EeJxNjDEKhEAMAL8iqQ0YMWvW3tY_ZLMGBLlmtzq5vx_pLGcY5oEG2wDJhU_NM5ZChkROKE4LGnvWVSpPtsI4wB3x-cH9CPoGta79av2yFspDObmWmevrVogTVjZNXC1JFvj9AcvHIKo
+2026-10-24 15:30 71-54 Bruno https://basket.fi/live/?%7Ew=f%7EeJwtjEEKhDAMAL8iORsw0rSN9736h5o2ICx7aU-Kf18CHmcY5oYO2wTRMrciKx4HKRIZYTYKqGxSUq68aIJ5gq_H7Yef3ely6qOMs49TuytzRaZisZrf6nuThTFUjRIS58YFnj_GrCBg
 2026-11-14 14:45 63-82 Bruno https://basket.fi/live/?%7Ew=f%7EeJwtjEEKhDAMAL8iORswrbWt9736hzZNQBAv7WnFvy-BPc4wzAMd9gk2TUFKdlgrMRIpYVJakYPmElMLC0eYJ7gslhs_h9HXqI8yzj5O7qbUVBJx5Cvbrf1v4gU1e425Lpt3Au8PxcoggA
 2026-11-21 19:45 75-72 Bruno https://basket.fi/sarjat/tilastopalvelu/?gs_game=sr%3Agame%3Abcce1521-bb1d-11f1-af47-353d1bb04155&gs_tab=overview&gs_game_details_tab=box-score | Bruno 18 PTS · 6 REB · 2 AST · EFF 7 · 30:14 MIN · FG 6/17 · 3P 0/8 · FT 6/8
 
