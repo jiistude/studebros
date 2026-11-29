@@ -469,11 +469,10 @@ function tilastorivi(teksti, lapsi) {
   let t = String(teksti || "").trim();
   if (lapsi && t.toLowerCase().startsWith(lapsi.toLowerCase() + " ")) t = t.slice(lapsi.length).trim();
   const osat = t.split(/\s+·\s+/);
-  if (osat.length < 2) return null;
   const iso = [], pieni = [];
   for (const osa of osat) {
     let m;
-    if ((m = osa.match(/^(\d+)\s+(PTS|REB|AST|STL|BLK|TO)$/i))) iso.push(`<b>${m[1]}</b> ${m[2].toUpperCase()}`);
+    if ((m = osa.match(/^(\d+)\s+(PTS|REB|AST|STL|BLK|TO|PF)$/i))) iso.push(`<b>${m[1]}</b> ${m[2].toUpperCase()}`);
     else if ((m = osa.match(/^EFF\s+(-?\d+)$/i))) iso.push(`EFF <b>${m[1]}</b>`);
     else if ((m = osa.match(/^([\d:.]+)\s+MIN$/i))) pieni.push(`${esc(m[1])} MIN`);
     else if ((m = osa.match(/^(FG|3P|2P|FT)\s+(\d+\/\d+)$/i))) pieni.push(`${m[1].toUpperCase()} ${m[2]}`);
@@ -526,10 +525,19 @@ function ottelukortti(o, varit) {
     keski = `<div class="tila" hidden></div><div class="kello">${esc(o.kello)}</div>`;
   }
 
-  const tilasto = o.muistiinpano ? tilastorivi(o.muistiinpano, o.lapsi) : null;
+  // Muistiinpanossa voi olla vapaata tekstiä ennen tilastoriviä:
+  // "MU19 SM-karsintaa. Bruno 22 PTS · 5 PF".
+  let vapaa = o.muistiinpano || "", tilasto = null;
+  if (vapaa) {
+    const kohta = vapaa.search(new RegExp(`(^|\\s)(${o.lapsi ? o.lapsi.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s+" : ""})?\\d+\\s+PTS\\b`, "i"));
+    if (kohta >= 0) {
+      tilasto = tilastorivi(vapaa.slice(kohta).trim(), o.lapsi);
+      if (tilasto) vapaa = vapaa.slice(0, kohta).trim();
+    }
+  }
   const alla = [
-    tilasto ? `<div class="pelaaja"><div class="nimi">${esc(o.lapsi)}</div>${tilasto}</div>` :
-      o.muistiinpano ? `<div class="muistiinpano">${muistiinpanoHtml(o.muistiinpano)}</div>` : "",
+    vapaa ? `<div class="muistiinpano">${muistiinpanoHtml(vapaa)}</div>` : "",
+    tilasto ? `<div class="pelaaja"><div class="nimi">${esc(o.lapsi)}</div>${tilasto}</div>` : "",
     o.poissa ? `<div class="poissaMerkki">${esc(o.lapsi)} ei ole mukana tässä pelissä</div>` : "",
     kartta,
     painikkeet,
