@@ -239,6 +239,15 @@ function lueTulokset() {
         .replace(/\s+/g, " ").replace(/\|\s*$/, "").trim();
     }
 
+    // Sana "eilinkkiä" ennen pystyviivaa poistaa ottelun tilastolinkin kokonaan,
+    // myös tulospalvelun automaattisen (esim. kun ottelun sivu on poistettu).
+    const [ennen, ...jalkeen] = puhdas.split("|");
+    if (/(^|\s)eilinkki(ä|a)(?=\s|$)/i.test(ennen)) {
+      linkki = "-";
+      puhdas = [ennen.replace(/(^|\s)eilinkki(ä|a)(?=\s|$)/i, " ").replace(/\s+/g, " ").trim(), ...jalkeen]
+        .join(" | ").replace(/\s*\|\s*$/, "").trim();
+    }
+
     const osat = puhdas.match(
       /^(\d{4}-\d{2}-\d{2})(?:\s+(\d{1,2})[:.](\d{2}))?\s+(\d{1,3})\s*[-–—]\s*(\d{1,3})(?:\s+([^\s|]+))?\s*(?:\|\s*(.*))?$/
     );
@@ -1177,7 +1186,8 @@ async function main() {
       o.pisteetKoti = t.koti;
       o.pisteetVieras = t.vieras;
       o.muistiinpano = t.muistiinpano;
-      if (t.linkki) { o.linkki = t.linkki; o.linkkiKasin = true; }
+      if (t.linkki === "-") { o.linkki = ""; o.linkkiKasin = true; }
+      else if (t.linkki) { o.linkki = t.linkki; o.linkkiKasin = true; }
     }
   }
   if (tulokset.length) console.log(`Kirjattuja tuloksia: ${tulokset.length}.`);

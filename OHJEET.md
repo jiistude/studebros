@@ -147,6 +147,15 @@ kannattaa pyytää noin kerran kuussa tai kun ottelu siirtyy.
 Striimilinkkejä ei haeta automaattisesti. Liitolle on luvattu, että sivu käyttää vain julkisia
 kalenterisyötteitä, ja tulospalvelun tai KorisTV:n ajastettu lukeminen rikkoisi lupauksen.
 
+### Tilastolinkin poistaminen
+
+Tulospalvelusta haetulle ottelulle sivu tekee tilastolinkin itse. Jos ottelun sivu on poistettu
+(esim. valmistavat ottelut), kirjoita linkin paikalle sana `eilinkkiä`, niin painike jää pois:
+
+```
+2026-10-02 18:00 71-83 Werner eilinkkiä | valmistava ottelu
+```
+
 ### Tilastorivi tuloksen yhteydessä
 
 Pelaajan tilastot kirjoitetaan `tulokset.txt`-riville pystyviivan `|` jälkeen. Kohdat erotetaan
