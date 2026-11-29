@@ -1,5 +1,5 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 10.41",
+  "paivitetty": "29. marraskuuta 2026 klo 10.47",
   "tulevat": [
     {
       "match_id": "1012848",
@@ -731,10 +731,14 @@
       "vieras": "Torpan Pojat",
       "sarja": "Miesten I divisioona A",
       "halli": "Lappeenrannan Urheilutalo, Pohjolankatu 29, Lappeenranta",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006692/statistics",
+      "linkki": "https://basket.fi/live/?%7Ew=f%7EeJxNjDEOgCAMAL9COttEBKS4u_qHgjQhMS4wafy7wcnxLpe7ocKigFwMjucJWWdBrUVjMEQYxY6SDCWbGQYFR4_zievW6epUG7dSW0m1K_kCO81M_L8R7x6dcRx99nEPCZ4XuDAgqw",
       "lapsi": "Bruno",
       "joukkue": "ToPo M1A",
       "omaKotona": false,
+      "pisteetKoti": 67,
+      "pisteetVieras": 82,
+      "muistiinpano": "Bruno ei pelannut tässä ottelussa",
+      "linkkiKasin": true,
       "poissa": true,
       "striimi": "https://koristv.fi/lrnmky-m1/games/g/cvqhynqd",
       "mennyt": true
