@@ -1,5 +1,5 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 12.17",
+  "paivitetty": "29. marraskuuta 2026 klo 12.22",
   "tulevat": [
     {
       "match_id": "1012848",
@@ -1180,13 +1180,14 @@
       "vieras": "Ura Basket",
       "sarja": "19-vuotiaat pojat, SM-sarja",
       "halli": "Töölön Kisahalli, B-puoli, Paavo Nurmen Kuja 1, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006913/statistics",
+      "linkki": "https://basket.fi/live/?%7Ew=f%7EeJwtjEEKhDAMAL8iORsw0rSN9736h5o2ICx7aU-Kf18CHmcY5oYO2wTRMrciKx4HKRIZYTYKqGxSUq68aIJ5gq_H7Yef3ely6qOMs49TuytzRaZisZrf6nuThTFUjRIS58YFnj_GrCBg",
       "lapsi": "Bruno",
       "joukkue": "ToPo U19",
       "omaKotona": true,
       "pisteetKoti": 71,
       "pisteetVieras": 54,
       "muistiinpano": "",
+      "linkkiKasin": true,
       "striimi": "https://koristv.fi/koripallomu19sm/games/g/9dolftua",
       "mennyt": true
     },
@@ -1321,7 +1322,7 @@
       "vieras": "ToPo",
       "sarja": "19-vuotiaat pojat, SM-sarja",
       "halli": "Merilahden peruskoulu_Kallvikinniementie, Kallvikinniementie 1, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006905/statistics",
+      "linkki": "https://basket.fi/live/?%7Ew=f%7EeJxNjDEKhEAMAL8iqQ0YMWvW3tY_ZLMGBLlmtzq5vx_pLGcY5oEG2wDJhU_NM5ZChkROKE4LGnvWVSpPtsI4wB3x-cH9CPoGta79av2yFspDObmWmevrVogTVjZNXC1JFvj9AcvHIKo",
       "lapsi": "Bruno",
       "joukkue": "ToPo U19",
       "omaKotona": false,
