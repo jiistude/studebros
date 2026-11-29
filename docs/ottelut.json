@@ -1,5 +1,5 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 0.56",
+  "paivitetty": "29. marraskuuta 2026 klo 10.40",
   "tulevat": [
     {
       "match_id": "1012848",
@@ -94,6 +94,7 @@
       "lapsi": "Bruno",
       "joukkue": "ToPo M1A",
       "omaKotona": false,
+      "striimi": "https://koristv.fi/aco-m1/games/g/wfxcbo1k",
       "mennyt": false
     },
     {
