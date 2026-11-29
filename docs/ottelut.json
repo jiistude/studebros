@@ -1,22 +1,6 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 13.56",
+  "paivitetty": "30. marraskuuta 2026 klo 1.20",
   "tulevat": [
-    {
-      "match_id": "1012848",
-      "alku": "2026-11-29T11:30:00.000Z",
-      "paiva": "2026-11-29",
-      "kello": "13:30",
-      "koti": "Tampereen Pyrintö",
-      "vieras": "Pussihukat /Punainen",
-      "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
-      "halli": "Hervannan vapaa-aikakeskus, Lindforsinkatu 5 , Tampere",
-      "linkki": "https://tulospalvelu.basket.fi/match/1012848/preview",
-      "lapsi": "Moritz",
-      "joukkue": "RPC",
-      "omaKotona": false,
-      "striimi": "https://koristv.fi/rpc-p15/games/g/o2xbnf6y",
-      "mennyt": false
-    },
     {
       "match_id": "1006930",
       "alku": "2026-12-02T15:45:00.000Z",
@@ -690,6 +674,22 @@
     }
   ],
   "menneet": [
+    {
+      "match_id": "1012848",
+      "alku": "2026-11-29T11:30:00.000Z",
+      "paiva": "2026-11-29",
+      "kello": "13:30",
+      "koti": "Tampereen Pyrintö",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+      "halli": "Hervannan vapaa-aikakeskus, Lindforsinkatu 5 , Tampere",
+      "linkki": "https://tulospalvelu.basket.fi/match/1012848/statistics",
+      "lapsi": "Moritz",
+      "joukkue": "RPC",
+      "omaKotona": false,
+      "striimi": "https://koristv.fi/rpc-p15/games/g/o2xbnf6y",
+      "mennyt": true
+    },
     {
       "match_id": "1010012",
       "alku": "2026-11-28T08:00:00.000Z",
