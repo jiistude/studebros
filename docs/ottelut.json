@@ -1,5 +1,5 @@
 {
-  "paivitetty": "30. marraskuuta 2026 klo 15.40",
+  "paivitetty": "30. marraskuuta 2026 klo 23.07",
   "tulevat": [
     {
       "match_id": "1006930",
@@ -14,6 +14,7 @@
       "lapsi": "Bruno",
       "joukkue": "ToPo U19",
       "omaKotona": true,
+      "poissa": true,
       "striimi": "https://koristv.fi/koripallomu19sm/games/g/bf96lxfk",
       "mennyt": false
     },
@@ -30,6 +31,7 @@
       "lapsi": "Bruno",
       "joukkue": "ToPo M1A",
       "omaKotona": true,
+      "poissa": true,
       "striimi": "https://koristv.fi/topo-m1/games/g/bwgpf8kf",
       "mennyt": false
     },
