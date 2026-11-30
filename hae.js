@@ -509,7 +509,7 @@ function ottelukortti(o, varit) {
     const merkki = `<div class="merkki${oma ? " oma" : ""}${l.length > 4 ? " l5" : l.length > 3 ? " l4" : ""}">${esc(l)}</div>`;
     const joukkue = `<div class="joukkue">${merkki}<div class="jnimi${oma ? " oma" : ""}">${esc(nimi)}</div></div>`;
     const p = onTulos ? `<div class="pisteet-iso${voitti === false ? " havio" : ""}">${pisteet}</div>` : "";
-    return `<div class="puoli ${sivu}">${sivu === "vasen" ? joukkue + p : p + joukkue}</div>`;
+    return `<div class="puoli ${sivu}${onTulos ? "" : " ilman-tulosta"}">${sivu === "vasen" ? joukkue + p : p + joukkue}</div>`;
   };
   const kotiVoitti = onTulos ? o.pisteetKoti > o.pisteetVieras : null;
   const vasen = puoli(o.koti, o.pisteetKoti, o.omaKotona === true, "vasen", onTulos ? kotiVoitti : null);
