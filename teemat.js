@@ -648,6 +648,9 @@ const KORTTI = `
   }
   .kortti .puoli { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 8px; min-width: 0; }
   .kortti .puoli.oikea { grid-template-columns: auto 1fr; }
+  /* Ilman tulosta puolikkaassa on vain joukkue: se keskitetään omaan sarakkeeseensa,
+     jolloin kellonaika on kortin keskellä. */
+  .kortti .puoli.ilman-tulosta { grid-template-columns: 1fr; }
   .kortti .joukkue { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 0; gap: 4px; }
   .kortti .merkki {
     width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
