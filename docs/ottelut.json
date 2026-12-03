@@ -1,23 +1,6 @@
 {
-  "paivitetty": "2. joulukuuta 2026 klo 16.38",
+  "paivitetty": "3. joulukuuta 2026 klo 4.16",
   "tulevat": [
-    {
-      "match_id": "1006930",
-      "alku": "2026-12-02T15:45:00.000Z",
-      "paiva": "2026-12-02",
-      "kello": "17:45",
-      "koti": "ToPo",
-      "vieras": "WB-Pantterit",
-      "sarja": "19-vuotiaat pojat, SM-sarja",
-      "halli": "Pirkkolahalli, Pirkkolan metsätie 8, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006930/preview",
-      "lapsi": "Bruno",
-      "joukkue": "ToPo U19",
-      "omaKotona": true,
-      "poissa": true,
-      "striimi": "https://koristv.fi/koripallomu19sm/games/g/bf96lxfk",
-      "mennyt": false
-    },
     {
       "match_id": "1006737",
       "alku": "2026-12-05T16:00:00.000Z",
@@ -676,6 +659,23 @@
     }
   ],
   "menneet": [
+    {
+      "match_id": "1006930",
+      "alku": "2026-12-02T15:45:00.000Z",
+      "paiva": "2026-12-02",
+      "kello": "17:45",
+      "koti": "ToPo",
+      "vieras": "WB-Pantterit",
+      "sarja": "19-vuotiaat pojat, SM-sarja",
+      "halli": "Pirkkolahalli, Pirkkolan metsätie 8, Helsinki",
+      "linkki": "https://tulospalvelu.basket.fi/match/1006930/statistics",
+      "lapsi": "Bruno",
+      "joukkue": "ToPo U19",
+      "omaKotona": true,
+      "poissa": true,
+      "striimi": "https://koristv.fi/koripallomu19sm/games/g/bf96lxfk",
+      "mennyt": true
+    },
     {
       "match_id": "1012848",
       "alku": "2026-11-29T11:30:00.000Z",
