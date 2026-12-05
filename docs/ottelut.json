@@ -1,23 +1,6 @@
 {
-  "paivitetty": "5. joulukuuta 2026 klo 13.57",
+  "paivitetty": "6. joulukuuta 2026 klo 1.28",
   "tulevat": [
-    {
-      "match_id": "1006737",
-      "alku": "2026-12-05T16:00:00.000Z",
-      "paiva": "2026-12-05",
-      "kello": "18:00",
-      "koti": "Torpan Pojat",
-      "vieras": "Pyrintö Akatemia",
-      "sarja": "Miesten I divisioona A",
-      "halli": "Munkkiniemen Yhteiskoulu, Laajalahdentie 21, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006737/preview",
-      "lapsi": "Bruno",
-      "joukkue": "ToPo M1A",
-      "omaKotona": true,
-      "poissa": true,
-      "striimi": "https://koristv.fi/topo-m1/games/g/bwgpf8kf",
-      "mennyt": false
-    },
     {
       "match_id": "1006765",
       "alku": "2026-12-06T13:00:00.000Z",
@@ -659,6 +642,23 @@
     }
   ],
   "menneet": [
+    {
+      "match_id": "1006737",
+      "alku": "2026-12-05T16:00:00.000Z",
+      "paiva": "2026-12-05",
+      "kello": "18:00",
+      "koti": "Torpan Pojat",
+      "vieras": "Pyrintö Akatemia",
+      "sarja": "Miesten I divisioona A",
+      "halli": "Munkkiniemen Yhteiskoulu, Laajalahdentie 21, Helsinki",
+      "linkki": "https://tulospalvelu.basket.fi/match/1006737/statistics",
+      "lapsi": "Bruno",
+      "joukkue": "ToPo M1A",
+      "omaKotona": true,
+      "poissa": true,
+      "striimi": "https://koristv.fi/topo-m1/games/g/bwgpf8kf",
+      "mennyt": true
+    },
     {
       "match_id": "1006930",
       "alku": "2026-12-02T15:45:00.000Z",
