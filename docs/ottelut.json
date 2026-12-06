@@ -1,22 +1,6 @@
 {
-  "paivitetty": "6. joulukuuta 2026 klo 13.54",
+  "paivitetty": "7. joulukuuta 2026 klo 1.38",
   "tulevat": [
-    {
-      "match_id": "1006765",
-      "alku": "2026-12-06T13:00:00.000Z",
-      "paiva": "2026-12-06",
-      "kello": "15:00",
-      "koti": "HBA-Märsky",
-      "vieras": "Lappeenrannan NMKY",
-      "sarja": "Miesten I divisioona A",
-      "halli": "Urhea-halli, Mäkelänkatu 47, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006765/preview",
-      "lapsi": "Werner",
-      "joukkue": "HBA M1A",
-      "omaKotona": true,
-      "striimi": "https://koristv.fi/hba-m1/games/g/dyaw52ub",
-      "mennyt": false
-    },
     {
       "match_id": "1006739",
       "alku": "2026-12-10T17:00:00.000Z",
@@ -642,6 +626,22 @@
     }
   ],
   "menneet": [
+    {
+      "match_id": "1006765",
+      "alku": "2026-12-06T13:00:00.000Z",
+      "paiva": "2026-12-06",
+      "kello": "15:00",
+      "koti": "HBA-Märsky",
+      "vieras": "Lappeenrannan NMKY",
+      "sarja": "Miesten I divisioona A",
+      "halli": "Urhea-halli, Mäkelänkatu 47, Helsinki",
+      "linkki": "https://tulospalvelu.basket.fi/match/1006765/statistics",
+      "lapsi": "Werner",
+      "joukkue": "HBA M1A",
+      "omaKotona": true,
+      "striimi": "https://koristv.fi/hba-m1/games/g/dyaw52ub",
+      "mennyt": true
+    },
     {
       "match_id": "1006737",
       "alku": "2026-12-05T16:00:00.000Z",
