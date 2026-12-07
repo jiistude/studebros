@@ -1,5 +1,5 @@
 {
-  "paivitetty": "7. joulukuuta 2026 klo 1.38",
+  "paivitetty": "7. joulukuuta 2026 klo 14.17",
   "tulevat": [
     {
       "match_id": "1006739",
@@ -635,10 +635,14 @@
       "vieras": "Lappeenrannan NMKY",
       "sarja": "Miesten I divisioona A",
       "halli": "Urhea-halli, Mäkelänkatu 47, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006765/statistics",
+      "linkki": "https://basket.fi/live/?%7Ew=f%7EeJwdjDEKwzAMAL8SNFcQxY4Udc_aP8iOBYHQxZ5a-vdWHe847g0d7hPQYjnJoqilMBI5oXpzVDHedF3LNjvcJrgibk_cH0GvoD5snH2ctYfyUJ60kmVCo9_jfzPOFUWUmyXJMx_w-QKE0R-a",
       "lapsi": "Werner",
       "joukkue": "HBA M1A",
       "omaKotona": true,
+      "pisteetKoti": 103,
+      "pisteetVieras": 89,
+      "muistiinpano": "Werner 12 PTS · 3 REB · 5 AST · EFF 14 · 28:16 MIN · FG 4/9 · 3P 1/5 · FT 3/5",
+      "linkkiKasin": true,
       "striimi": "https://koristv.fi/hba-m1/games/g/dyaw52ub",
       "mennyt": true
     },
