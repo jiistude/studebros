@@ -1,5 +1,5 @@
 {
-  "paivitetty": "7. joulukuuta 2026 klo 14.17",
+  "paivitetty": "7. joulukuuta 2026 klo 14.22",
   "tulevat": [
     {
       "match_id": "1006739",
@@ -30,6 +30,7 @@
       "lapsi": "Bruno",
       "joukkue": "ToPo M1A",
       "omaKotona": false,
+      "poissa": true,
       "striimi": "https://koristv.fi/aco-m1/games/g/wfxcbo1k",
       "mennyt": false
     },
@@ -46,6 +47,7 @@
       "lapsi": "Moritz",
       "joukkue": "U15 1D",
       "omaKotona": false,
+      "poissa": true,
       "mennyt": false
     },
     {
