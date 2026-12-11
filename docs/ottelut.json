@@ -1,22 +1,6 @@
 {
-  "paivitetty": "10. joulukuuta 2026 klo 20.10",
+  "paivitetty": "11. joulukuuta 2026 klo 10.41",
   "tulevat": [
-    {
-      "match_id": "1006739",
-      "alku": "2026-12-10T17:00:00.000Z",
-      "paiva": "2026-12-10",
-      "kello": "19:00",
-      "koti": "Pyrintö Akatemia",
-      "vieras": "HBA-Märsky",
-      "sarja": "Miesten I divisioona A",
-      "halli": "Pyynikin palloiluhalli, Ammattikoulunkatu 20, Tampere",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006739/preview",
-      "lapsi": "Werner",
-      "joukkue": "HBA M1A",
-      "omaKotona": false,
-      "striimi": "https://koristv.fi/pyrinto-m1-a/games/g/33ks993p",
-      "mennyt": false
-    },
     {
       "match_id": "1006735",
       "alku": "2026-12-11T16:30:00.000Z",
@@ -628,6 +612,22 @@
     }
   ],
   "menneet": [
+    {
+      "match_id": "1006739",
+      "alku": "2026-12-10T17:00:00.000Z",
+      "paiva": "2026-12-10",
+      "kello": "19:00",
+      "koti": "Pyrintö Akatemia",
+      "vieras": "HBA-Märsky",
+      "sarja": "Miesten I divisioona A",
+      "halli": "Pyynikin palloiluhalli, Ammattikoulunkatu 20, Tampere",
+      "linkki": "https://tulospalvelu.basket.fi/match/1006739/statistics",
+      "lapsi": "Werner",
+      "joukkue": "HBA M1A",
+      "omaKotona": false,
+      "striimi": "https://koristv.fi/pyrinto-m1-a/games/g/33ks993p",
+      "mennyt": true
+    },
     {
       "match_id": "1006765",
       "alku": "2026-12-06T13:00:00.000Z",
