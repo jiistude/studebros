@@ -35,6 +35,7 @@
 2026-09-13 78-66 https://tulospalvelu.basket.fi/match/1009988/progress | Kauden avaus. Moritz 8p.
 2026-09-30 54-99 https://tulospalvelu.basket.fi/match/1009992/progress | Aluedivaria RPC ryhmällä. Moritz 17p.
 2026-11-21 12:30 110-70 Moritz https://tulospalvelu.basket.fi/match/1010007/progress
+2026-12-12 13:00 105-87 Moritz https://tulospalvelu.basket.fi/match/1010016/progress
 
 # --- Moritz, U16 1D ---
 2026-10-24 14:30 52-126
