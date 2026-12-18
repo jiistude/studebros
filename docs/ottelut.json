@@ -1,5 +1,5 @@
 {
-  "paivitetty": "18. joulukuuta 2026 klo 18.20",
+  "paivitetty": "18. joulukuuta 2026 klo 18.21",
   "tulevat": [
     {
       "match_id": "1006760",
@@ -593,7 +593,6 @@
       "lapsi": "Moritz",
       "joukkue": "U15 1D",
       "omaKotona": false,
-      "poissa": true,
       "mennyt": true
     },
     {
