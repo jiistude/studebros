@@ -1,5 +1,5 @@
 {
-  "paivitetty": "18. joulukuuta 2026 klo 18.21",
+  "paivitetty": "18. joulukuuta 2026 klo 19.21",
   "tulevat": [
     {
       "match_id": "1006760",
@@ -589,10 +589,14 @@
       "vieras": "Pussihukat /Punainen",
       "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
       "halli": "Kokonhalli, Jääkiekkotie 3, Porvoo",
-      "linkki": "https://tulospalvelu.basket.fi/match/1010016/statistics",
+      "linkki": "https://tulospalvelu.basket.fi/match/1010016/progress",
       "lapsi": "Moritz",
       "joukkue": "U15 1D",
       "omaKotona": false,
+      "pisteetKoti": 105,
+      "pisteetVieras": 87,
+      "muistiinpano": "",
+      "linkkiKasin": true,
       "mennyt": true
     },
     {
