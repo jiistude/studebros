@@ -1,5 +1,5 @@
 {
-  "paivitetty": "18. joulukuuta 2026 klo 11.35",
+  "paivitetty": "18. joulukuuta 2026 klo 18.20",
   "tulevat": [
     {
       "match_id": "1006760",
@@ -30,6 +30,7 @@
       "lapsi": "Bruno",
       "joukkue": "ToPo M1A",
       "omaKotona": true,
+      "poissa": true,
       "striimi": "https://koristv.fi/topo-m1/games/g/st0ih5ez",
       "mennyt": false
     },
