@@ -1,5 +1,5 @@
 {
-  "paivitetty": "18. joulukuuta 2026 klo 19.21",
+  "paivitetty": "18. joulukuuta 2026 klo 19.27",
   "tulevat": [
     {
       "match_id": "1006760",
@@ -10,10 +10,14 @@
       "vieras": "ACO Basket",
       "sarja": "Miesten I divisioona A",
       "halli": "Urhea-halli, Mäkelänkatu 47, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006760/preview",
+      "linkki": "https://basket.fi/live/?~w=f~eJwlzLENAyEMBdBdfo0lfIbD0Ke9HQDZ0klRGqgSZfcUeQO8DxYaNI-a-3lQZ3NidqYqqjQ8RZ-iM1lHwBMN9qLHhYA3Gtbu-177ngsBjoaYaz6mROrs8f-Ms1QqpUxLImmY4vsDBE4erQ",
       "lapsi": "Werner",
       "joukkue": "HBA M1A",
       "omaKotona": true,
+      "pisteetKoti": 60,
+      "pisteetVieras": 93,
+      "muistiinpano": "Werner 2 PTS · 6 REB · 4 AST · EFF 2 · 29:22 MIN · FG 1/5 · 3P 0/1 · FT 0/2",
+      "linkkiKasin": true,
       "striimi": "https://koristv.fi/hba-m1/games/g/5q1twm6b",
       "mennyt": false
     },
