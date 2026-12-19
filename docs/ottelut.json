@@ -1,5 +1,5 @@
 {
-  "paivitetty": "19. joulukuuta 2026 klo 11.12",
+  "paivitetty": "19. joulukuuta 2026 klo 22.32",
   "tulevat": [
     {
       "match_id": "1006707",
@@ -98,6 +98,21 @@
       "mennyt": false
     },
     {
+      "match_id": "1027702",
+      "alku": "2027-01-20T17:30:00.000Z",
+      "paiva": "2027-01-20",
+      "kello": "19:30",
+      "koti": "Pussihukat /Punainen",
+      "vieras": "ToPo",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027702/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": true,
+      "mennyt": false
+    },
+    {
       "match_id": "1006709",
       "alku": "2027-01-22T16:30:00.000Z",
       "paiva": "2027-01-22",
@@ -146,6 +161,21 @@
       "mennyt": false
     },
     {
+      "match_id": "1027698",
+      "alku": "2027-01-28T17:15:00.000Z",
+      "paiva": "2027-01-28",
+      "kello": "19:15",
+      "koti": "WB-Pantterit",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Laajasalon palloiluhalli, Sarvastonkaari 23, Helsinki",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027698/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": false,
+      "mennyt": false
+    },
+    {
       "match_id": "1006769",
       "alku": "2027-01-29T15:30:00.000Z",
       "paiva": "2027-01-29",
@@ -191,6 +221,21 @@
       "joukkue": "ToPo U19",
       "omaKotona": true,
       "striimi": "https://koristv.fi/koripallomu19sm/games/g/y5mpkve7",
+      "mennyt": false
+    },
+    {
+      "match_id": "1027707",
+      "alku": "2027-01-30T13:45:00.000Z",
+      "paiva": "2027-01-30",
+      "kello": "15:45",
+      "koti": "Tapiolan Honka",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Honkahalli Pihlajalinna, Urheilupuistontie 2, Espoo",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027707/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": false,
       "mennyt": false
     },
     {
@@ -274,6 +319,21 @@
       "mennyt": false
     },
     {
+      "match_id": "1027711",
+      "alku": "2027-02-06T14:30:00.000Z",
+      "paiva": "2027-02-06",
+      "kello": "16:30",
+      "koti": "Pussihukat /Punainen",
+      "vieras": "RiKos",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Kartanonkosken koulu, Tilkuntie 5, Vantaa",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027711/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": true,
+      "mennyt": false
+    },
+    {
       "match_id": "1006670",
       "alku": "2027-02-11T16:30:00.000Z",
       "paiva": "2027-02-11",
@@ -303,6 +363,21 @@
       "joukkue": "ToPo U19",
       "omaKotona": false,
       "striimi": "https://koristv.fi/koripallomu19sm/games/g/w1axam7q",
+      "mennyt": false
+    },
+    {
+      "match_id": "1027714",
+      "alku": "2027-02-14T12:00:00.000Z",
+      "paiva": "2027-02-14",
+      "kello": "14:00",
+      "koti": "Kori-80/Kombo",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Killan koulu, Sarvimäentie 35, Kerava",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027714/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": false,
       "mennyt": false
     },
     {
@@ -434,6 +509,36 @@
       "mennyt": false
     },
     {
+      "match_id": "1027720",
+      "alku": "2027-03-06T10:30:00.000Z",
+      "paiva": "2027-03-06",
+      "kello": "12:30",
+      "koti": "Pussihukat /Punainen",
+      "vieras": "HNMKY Valkoinen",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Kartanonkosken koulu, Tilkuntie 5, Vantaa",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027720/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": true,
+      "mennyt": false
+    },
+    {
+      "match_id": "1027726",
+      "alku": "2027-03-13T10:30:00.000Z",
+      "paiva": "2027-03-13",
+      "kello": "12:30",
+      "koti": "LePy",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Karakallion koulu, Kotkakuja 5, Espoo",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027726/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": false,
+      "mennyt": false
+    },
+    {
       "match_id": "1006958",
       "alku": "2027-03-13T12:00:00.000Z",
       "paiva": "2027-03-13",
@@ -498,6 +603,36 @@
       "mennyt": false
     },
     {
+      "match_id": "1027732",
+      "alku": "2027-03-20T12:30:00.000Z",
+      "paiva": "2027-03-20",
+      "kello": "14:30",
+      "koti": "Pussihukat /Punainen",
+      "vieras": "MaSu",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Kartanonkosken koulu, Tilkuntie 5, Vantaa",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027732/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": true,
+      "mennyt": false
+    },
+    {
+      "match_id": "1027738",
+      "alku": "2027-03-30T14:45:00.000Z",
+      "paiva": "2027-03-30",
+      "kello": "17:45",
+      "koti": "Porvoon Tarmo",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Strömborgska skolan, Peippolantie 3, Porvoo",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027738/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": false,
+      "mennyt": false
+    },
+    {
       "match_id": "1006975",
       "alku": "2027-04-03T14:30:00.000Z",
       "paiva": "2027-04-03",
@@ -543,6 +678,21 @@
       "joukkue": "ToPo U19",
       "omaKotona": false,
       "striimi": "https://koristv.fi/koripallomu19sm/games/g/hqiagkxf",
+      "mennyt": false
+    },
+    {
+      "match_id": "1027748",
+      "alku": "2027-04-17T13:30:00.000Z",
+      "paiva": "2027-04-17",
+      "kello": "16:30",
+      "koti": "Pussihukat /Punainen",
+      "vieras": "Rekolan Urheilijat",
+      "sarja": "15-vuotiaat pojat I divisioona Eteläinen alue",
+      "halli": "Kartanonkosken koulu, Tilkuntie 5, Vantaa",
+      "linkki": "https://tulospalvelu.basket.fi/match/1027748/preview",
+      "lapsi": "Moritz",
+      "joukkue": "U15 1D",
+      "omaKotona": true,
       "mennyt": false
     }
   ],
