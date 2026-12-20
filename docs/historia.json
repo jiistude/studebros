@@ -615,6 +615,20 @@
   "joukkue": "HBA M1A",
   "omaKotona": false
  },
+ "1023896|Moritz|RPC": {
+  "match_id": "1023896",
+  "alku": "2027-01-10T09:45:00.000Z",
+  "paiva": "2027-01-10",
+  "kello": "11:45",
+  "koti": "Pussihukat /Punainen",
+  "vieras": "Kouvot",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Martinlaakson koulu, Martinlaaksonpolku 9, Vantaa",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": true
+ },
  "1006761|Werner|HBA M1A": {
   "match_id": "1006761",
   "alku": "2027-01-13T16:30:00.000Z",
@@ -797,6 +811,20 @@
   "joukkue": "U15 1D",
   "omaKotona": false
  },
+ "1023903|Moritz|RPC": {
+  "match_id": "1023903",
+  "alku": "2027-01-31T08:30:00.000Z",
+  "paiva": "2027-01-31",
+  "kello": "10:30",
+  "koti": "WB-Pantterit",
+  "vieras": "Pussihukat /Punainen",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Laajasalon palloiluhalli, Sarvastonkaari 23, Helsinki",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": false
+ },
  "1006673|Werner|HBA M1A": {
   "match_id": "1006673",
   "alku": "2027-01-31T14:00:00.000Z",
@@ -880,6 +908,20 @@
   "lapsi": "Moritz",
   "joukkue": "U15 1D",
   "omaKotona": true
+ },
+ "1023900|Moritz|RPC": {
+  "match_id": "1023900",
+  "alku": "2027-02-07T16:00:00.000Z",
+  "paiva": "2027-02-07",
+  "kello": "18:00",
+  "koti": "HNMKY",
+  "vieras": "Pussihukat /Punainen",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Malmin palloiluhalli 1, Siemenkuja 3, Helsinki",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": false
  },
  "1006670|Bruno|ToPo M1A": {
   "match_id": "1006670",
@@ -1007,6 +1049,20 @@
   "joukkue": "ToPo U19",
   "omaKotona": true
  },
+ "1023909|Moritz|RPC": {
+  "match_id": "1023909",
+  "alku": "2027-02-28T10:00:00.000Z",
+  "paiva": "2027-02-28",
+  "kello": "12:00",
+  "koti": "HoNsU",
+  "vieras": "Pussihukat /Punainen",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Gradia, Viitaniemen ammattioppilaitos, D-sali, Viitaniementie 1, Jyväskylä",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": false
+ },
  "1006705|Bruno|ToPo M1A": {
   "match_id": "1006705",
   "alku": "2027-03-05T16:30:00.000Z",
@@ -1049,6 +1105,20 @@
   "joukkue": "U15 1D",
   "omaKotona": true
  },
+ "1023908|Moritz|RPC": {
+  "match_id": "1023908",
+  "alku": "2027-03-07T12:45:00.000Z",
+  "paiva": "2027-03-07",
+  "kello": "14:45",
+  "koti": "Pussihukat /Punainen",
+  "vieras": "TuNMKY",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Martinlaakson koulu, Martinlaaksonpolku 9, Vantaa",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": true
+ },
  "1027726|Moritz|U15 1D": {
   "match_id": "1027726",
   "alku": "2027-03-13T10:30:00.000Z",
@@ -1076,6 +1146,20 @@
   "lapsi": "Bruno",
   "joukkue": "ToPo U19",
   "omaKotona": false
+ },
+ "1023914|Moritz|RPC": {
+  "match_id": "1023914",
+  "alku": "2027-03-14T10:15:00.000Z",
+  "paiva": "2027-03-14",
+  "kello": "12:15",
+  "koti": "Pussihukat /Punainen",
+  "vieras": "Tampereen Pyrintö",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Martinlaakson koulu, Martinlaaksonpolku 9, Vantaa",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": true
  },
  "1006703|Bruno|ToPo M1A": {
   "match_id": "1006703",
@@ -1132,6 +1216,20 @@
   "lapsi": "Moritz",
   "joukkue": "U15 1D",
   "omaKotona": true
+ },
+ "1023919|Moritz|RPC": {
+  "match_id": "1023919",
+  "alku": "2027-03-21T12:15:00.000Z",
+  "paiva": "2027-03-21",
+  "kello": "14:15",
+  "koti": "Korihait",
+  "vieras": "Pussihukat /Punainen",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Uusikaupunki Areena Wintteri, Pohjoistullitie 3, Uusikaupunki",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
+  "omaKotona": false
  },
  "1027738|Moritz|U15 1D": {
   "match_id": "1027738",
