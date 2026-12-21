@@ -1,5 +1,5 @@
 {
-  "paivitetty": "20. joulukuuta 2026 klo 22.45",
+  "paivitetty": "21. joulukuuta 2026 klo 12.34",
   "tulevat": [
     {
       "match_id": "1006707",
@@ -254,21 +254,6 @@
       "mennyt": false
     },
     {
-      "match_id": "1023903",
-      "alku": "2027-01-31T08:30:00.000Z",
-      "paiva": "2027-01-31",
-      "kello": "10:30",
-      "koti": "WB-Pantterit",
-      "vieras": "Pussihukat /Punainen",
-      "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
-      "halli": "Laajasalon palloiluhalli, Sarvastonkaari 23, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1023903/preview",
-      "lapsi": "Moritz",
-      "joukkue": "RPC",
-      "omaKotona": false,
-      "mennyt": false
-    },
-    {
       "match_id": "1006673",
       "alku": "2027-01-31T14:00:00.000Z",
       "paiva": "2027-01-31",
@@ -392,6 +377,21 @@
       "joukkue": "ToPo M1A",
       "omaKotona": false,
       "striimi": "https://koristv.fi/jba-m1/games/g/9836729d",
+      "mennyt": false
+    },
+    {
+      "match_id": "1023903",
+      "alku": "2027-02-13T08:15:00.000Z",
+      "paiva": "2027-02-13",
+      "kello": "10:15",
+      "koti": "WB-Pantterit",
+      "vieras": "Pussihukat /Punainen",
+      "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+      "halli": "Vuosaaren lukio, Tyynylaavantie 11, Helsinki",
+      "linkki": "https://tulospalvelu.basket.fi/match/1023903/preview",
+      "lapsi": "Moritz",
+      "joukkue": "RPC",
+      "omaKotona": false,
       "mennyt": false
     },
     {

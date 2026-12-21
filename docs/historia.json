@@ -811,20 +811,6 @@
   "joukkue": "U15 1D",
   "omaKotona": false
  },
- "1023903|Moritz|RPC": {
-  "match_id": "1023903",
-  "alku": "2027-01-31T08:30:00.000Z",
-  "paiva": "2027-01-31",
-  "kello": "10:30",
-  "koti": "WB-Pantterit",
-  "vieras": "Pussihukat /Punainen",
-  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
-  "halli": "Laajasalon palloiluhalli, Sarvastonkaari 23, Helsinki",
-  "linkki": "",
-  "lapsi": "Moritz",
-  "joukkue": "RPC",
-  "omaKotona": false
- },
  "1006673|Werner|HBA M1A": {
   "match_id": "1006673",
   "alku": "2027-01-31T14:00:00.000Z",
@@ -935,6 +921,20 @@
   "linkki": "",
   "lapsi": "Bruno",
   "joukkue": "ToPo M1A",
+  "omaKotona": false
+ },
+ "1023903|Moritz|RPC": {
+  "match_id": "1023903",
+  "alku": "2027-02-13T08:15:00.000Z",
+  "paiva": "2027-02-13",
+  "kello": "10:15",
+  "koti": "WB-Pantterit",
+  "vieras": "Pussihukat /Punainen",
+  "sarja": "15-vuotiaat pojat, Robert Petersen Cup",
+  "halli": "Vuosaaren lukio, Tyynylaavantie 11, Helsinki",
+  "linkki": "",
+  "lapsi": "Moritz",
+  "joukkue": "RPC",
   "omaKotona": false
  },
  "1006967|Bruno|ToPo U19": {
